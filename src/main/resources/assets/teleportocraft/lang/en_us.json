@@ -1,0 +1,13 @@
+{
+  "itemGroup.teleportocraft": "Example Mod Tab",
+  "block.teleportocraft.example_block": "Example Block",
+  "item.teleportocraft.example_item": "Example Item",
+
+  "teleportocraft.configuration.title": "TeleportoCraft Configs",
+  "teleportocraft.configuration.section.teleportocraft.common.toml": "TeleportoCraft Configs",
+  "teleportocraft.configuration.section.teleportocraft.common.toml.title": "TeleportoCraft Configs",
+  "teleportocraft.configuration.items": "Item List",
+  "teleportocraft.configuration.logDirtBlock": "Log Dirt Block",
+  "teleportocraft.configuration.magicNumberIntroduction": "Magic Number Text",
+  "teleportocraft.configuration.magicNumber": "Magic Number"
+}
